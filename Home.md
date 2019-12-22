@@ -3,8 +3,8 @@
 
 
 ## Проекты документов
-[Решение собственника помещения](https://cloud.mail.ru/public/QrMs/3s8oZzNUu/проект%20решения.docx)  
-[Уведомление о проведении общего собрания "Капремонт инженерных сетей"](https://cloud.mail.ru/public/QrMs/3s8oZzNUu/Уведомление%20о%20проведении%20общего%20собрания%20Капремонт%20инженерных%20сетей.doc)
+[Тут](https://drive.google.com/drive/folders/1cGsu_6zHFKbC0ObRRhMd1OREPWmd8k7a)  
+
 
 ## Полезные ссылки
 [Региональная программа капитального ремонта Бибиревская ул. 3](https://repair.mos.ru/gkh/house/view/?id=9825)
